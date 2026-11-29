@@ -1,6 +1,6 @@
 # Finance and compliance plan - for agreement by every stakeholder
 
-Status: **draft v1, open for agreement.** Dated 2026-10-09; sections 2, 3, 5 and 6 revised 2026-10-11. Owner: Dmitrii Vasilev, sole founder.
+Status: **draft v1, open for agreement.** Dated 2026-10-09; sections 2, 3, 5 and 6 revised 2026-10-11. Author: Dmitrii Vasilev. Revised 2026-10-31 for a decentralised launch: sections 1, 3, 4, 5 and 6 no longer name any person's role. Section 1 still assumes a single shareholder-founder pattern (83(b), Form 5472) and is owed a rewrite; see `FACTS.md` section 2.
 
 This document is the plan: how the company is formed, what it costs, and the
 position the company takes on token compliance. Section 6 records who has agreed to it.
@@ -21,20 +21,20 @@ it is relied on.
 
 ## 1. Company formation
 
-**What:** a Delaware C-corporation, held 100% by the founder at formation. See
-`FACTS.md` section 2.
+**What:** a Delaware C-corporation. Who would hold its shares is not
+established. See `FACTS.md` section 2.
 
 **Why Delaware:**
 - the standard YC SAFE is written for a Delaware corporation;
 - investors expect one;
-- it can register for US grants (EIN, SAM.gov UEI, DARPA BAA portal).
+- it can register for US grants (EIN, SAM.gov UEI).
 
-**Route:** a formation service that handles the parts a non-US founder needs:
+**Route:** a formation service that handles the parts a non-US applicant needs:
 
 - the state filing;
 - the EIN without a US social security number;
 - the registered agent;
-- founder stock issuance;
+- initial stock issuance;
 - the 83(b) election.
 
 Candidates, with prices as published in 2026; re-check on the provider's own
@@ -42,12 +42,12 @@ page before paying:
 
 | Provider | One-time | Includes |
 |---|---|---|
-| Stripe Atlas (first choice) | USD 500 | State filing fee, EIN, first-year registered agent, founder stock, 83(b) filing support |
+| Stripe Atlas (first choice) | USD 500 | State filing fee, EIN, first-year registered agent, initial stock, 83(b) filing support |
 | Clerky | USD 499 | YC-style document stack |
 | Firstbase | USD 399 | Formation and agent |
 
-**Bank:** Mercury. Thailand is not on Mercury's prohibited-country list as of
-2026-10. Approval is case by case, so a second bank is kept as a fallback.
+**Bank:** Mercury. Approval is case by case, so a second bank is kept as a
+fallback.
 
 **Recurring costs and deadlines (estimates):**
 
@@ -56,15 +56,15 @@ page before paying:
 | Registered agent | USD 100 | Annual renewal | After the first year |
 | Delaware franchise tax + annual report | from USD 450 | 1 March | Use the assumed par value capital method. Delaware's default notice uses the authorized shares method, which can show a bill of tens of thousands of dollars; recalculate, do not pay it |
 | Federal return, Form 1120 with Form 5472 | Accountant, estimate USD 1,000-2,500 | 15 April (extension to 15 October) | Form 5472 is required because a foreign person owns 25% or more. The penalty for a missing form is USD 25,000, even with no income |
-| 83(b) election | Included in formation | **30 days after founder stock is issued** | Cannot be filed late |
+| 83(b) election | Included in formation | **30 days after the initial stock is issued** | Cannot be filed late |
 
 Estimated total: about USD 500 at formation, then roughly USD 1,500-3,000 a
 year before any legal work.
 
 ## 2. Investment
 
-There are no investors. The founder holds 100% of the equity (`FACTS.md`
-section 3, founder, 2026-10-11). The investment plan this section carried from
+There are no investors, and no equity has been issued (`FACTS.md` section 3,
+Owner, 2026-10-31). The investment plan this section carried from
 2026-10-09 was withdrawn on 2026-10-11; the repository history keeps it. Any
 future investment needs a row in `FACTS.md` first.
 
@@ -81,11 +81,12 @@ The design is recorded in `FACTS.md` section 6 and ledger rows E22-E23:
 - there is no sale;
 - tokens are released only as rewards for verified compute.
 
-On 2026-10-11 the founder decided that the sole authority to issue (mint) $TRI
-is his, that TON is its only chain of record, and that the TriToken contract on
-Base Sepolia is a retired testnet experiment: it is not $TRI, and its supply is
-not $TRI supply (`FACTS.md` sections 3.1 and 6). The design listed above is that
-retired contract's. No counsel has reviewed the positions below against it.
+On 2026-10-11 it was decided that TON is the only chain of record of $TRI, and
+that the TriToken contract on Base Sepolia is a retired testnet experiment: it
+is not $TRI, and its supply is not $TRI supply (`FACTS.md` sections 3.1 and 6).
+Who holds the authority to issue (mint) $TRI is not established under a
+decentralised launch (`FACTS.md`, Owner, 2026-10-31). The design listed above is
+that retired contract's. No counsel has reviewed the positions below against it.
 
 The design was chosen to keep the token outside securities-offering rules. The
 position in each jurisdiction:
@@ -94,16 +95,16 @@ position in each jurisdiction:
 |---|---|---|---|
 | United States | SEC and CFTC joint interpretation of 2026-03-17 (Commission-level). Solo and pool proof-of-work mining is not an offer or sale of securities: rewards pay for services to the network, not for the managerial efforts of others | The release of TRI only against a verified compute proof is closest to this case | **counsel**: TRI is an ERC-20 reward contract on Base, not native proof-of-work, so the interpretation applies by analogy only |
 | European Union | MiCA Article 4(3): Title II does not apply to crypto-assets offered free of charge or created automatically as a reward for maintaining the ledger or validating transactions. Article 4(4): the exemption falls away if the offeror seeks admission to trading on an EU platform | No sale and no listing sought | **counsel**: whether compute rewards fit 4(3), since Base, not TRI, maintains the ledger |
-| Thailand (founder's residence) | Emergency Decree on Digital Asset Businesses B.E. 2561 (2018). A public offering of digital tokens needs Thai SEC approval unless it is exempt. Using a token as a means of payment is prohibited. Operating an exchange or brokerage needs a licence | No offering, no payment use, no exchange operated | **counsel**: confirm that reward-only distribution is not an offering |
+| Thailand (relevance not established under a decentralised launch) | Emergency Decree on Digital Asset Businesses B.E. 2561 (2018). A public offering of digital tokens needs Thai SEC approval unless it is exempt. Using a token as a means of payment is prohibited. Operating an exchange or brokerage needs a licence | No offering, no payment use, no exchange operated | **counsel**: confirm that reward-only distribution is not an offering |
 
 **Red lines.** Each of these would change the analysis, and none may happen
 without counsel's written review and then a row in `FACTS.md`:
 
 - selling or pre-selling tokens;
-- a token listing initiated by the company or the founder;
+- a token listing initiated by the company or any person who controls it;
 - selling chips or hardware with a promise of token income;
 - marketing that points to token price or returns;
-- the founder or company earning tokens and selling them.
+- the company, or any person who controls it, earning tokens and selling them.
 
 **Gates before any mainnet deployment:**
 
@@ -115,29 +116,24 @@ without counsel's written review and then a row in `FACTS.md`:
 3. Obtain written legal opinions from US counsel and Thai counsel on the
    positions above.
 
-## 4. The founder's own position in Thailand
+## 4. Withdrawn: one person's tax and immigration position
 
-These are open, and each one needs **counsel** (Thai tax and immigration):
-
-- the personal tax treatment of income from a foreign company that is brought
-  into Thailand by a Thai tax resident;
-- whether working on the founder's own foreign company from Thailand needs a
-  particular visa or work permit.
-
-No statement on either belongs in any application until the answer is recorded
-in `FACTS.md`.
+Withdrawn 2026-10-31. The section covered the personal tax and immigration
+position of one individual. That is not a company fact, and this file records no
+person's residence (`FACTS.md` section 1). No statement on either belongs in any
+application.
 
 ## 5. Decisions and owners
 
 | # | Decision | Owner | State |
 |---|---|---|---|
-| D1 | Formation provider (Stripe Atlas proposed) | Founder | Open |
-| D2 | Bank and fallback bank | Founder | Open |
-| D3 | Accountant for Form 1120 / 5472 | Founder | Open |
-| D4 | US counsel for the token opinion | Founder | Open, quote to obtain |
-| D5 | Thai counsel for section 3 (Thailand) and section 4 | Founder | Open, quote to obtain |
-| D6 | Withdrawn 2026-10-11: there are no investors (`FACTS.md` section 3) | Founder | Closed |
-| D7 | Withdrawn 2026-10-11, as D6 | Founder | Closed |
+| D1 | Formation provider (Stripe Atlas proposed) | Not assigned | Open |
+| D2 | Bank and fallback bank | Not assigned | Open |
+| D3 | Accountant for Form 1120 / 5472 | Not assigned | Open |
+| D4 | US counsel for the token opinion | Not assigned | Open, quote to obtain |
+| D5 | Thai counsel for section 3 (Thailand) | Not assigned | Open, quote to obtain |
+| D6 | Withdrawn 2026-10-11: there are no investors (`FACTS.md` section 3) | - | Closed |
+| D7 | Withdrawn 2026-10-11, as D6 | - | Closed |
 
 ## 6. Agreement record
 
@@ -147,7 +143,7 @@ agreement.
 
 | Stakeholder | Role (see `FACTS.md`) | Scope to agree | State |
 |---|---|---|---|
-| Dmitrii Vasilev | Sole founder | All sections | Author |
+| Dmitrii Vasilev | Author of this document | All sections | Author |
 | US counsel | To be engaged | Sections 1-3 | Not engaged |
 | Thai counsel | To be engaged | Sections 3 and 4 | Not engaged |
 | Accountant | To be engaged | Section 1, recurring filings | Not engaged |

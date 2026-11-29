@@ -61,16 +61,16 @@ if so, what must be true first?
 Established (see FACTS.md in this repository; the evidence ledger,
 paper/evidence_ledger.md, is filed with the M0 batch):
 
-- One founder, Dmitrii Vasilev, based in Thailand. No legal entity exists
-  yet; a Delaware C-corporation is planned. There are no investors; the
-  founder holds 100 percent of the equity.
+- No legal entity exists yet; a Delaware C-corporation is under
+  consideration. There are no investors, and no equity has been issued. The
+  project launches decentralised; no person's role is recorded.
 - The numeric catalogue of the t27 language holds 109 formats in 13 clusters
   and is counted live on every check - never quoted from memory.
 - Board-level verification of ternary arithmetic on Artix-7 hardware exists
   and is reproduced by an external collaborator from public artefacts.
 - TriToken exists on Base Sepolia (testnet) only, as a retired testnet
-  experiment: it is not $TRI. $TRI has one issuing authority, the founder,
-  and one chain of record, TON. No mainnet token exists.
+  experiment: it is not $TRI. $TRI has one chain of record, TON; how the
+  authority to issue it is held is not established. No mainnet token exists.
   Three gates stand before any mainnet move: explorer-verified contract
   sources, a fixed key-acceptance registry, and legal opinions for the United
   States and Thailand.
@@ -108,8 +108,9 @@ which operators keep their own boards, execute work described in one spec
 language that compiles to FPGA bitstreams and to CPU/NPU code, and earn
 rewards against receipts. What is real today is the numeric stack, the
 compiler and the board proofs. The proposed economic constitution is no
-allocation, scheduled emission, and issuance by the founder alone, bounded
-by the published schedule and paid only for verified work; the testnet
+allocation, scheduled emission, and issuance bounded by the published
+schedule and paid only for verified work (who holds the issuing authority is
+not established); the testnet
 token on Base Sepolia, whose ownership is renounced, is a retired
 experiment and is not $TRI. What is not real today is the network
 itself, and this paper does not pretend otherwise.
@@ -168,10 +169,10 @@ one or answer all; disagreement is as welcome as agreement.
     regulate flows, not source. Where does this doctrine break?
 17. D8. How should a network treat an operator who lawfully participates in
     one jurisdiction and is sanctioned by another?
-18. D9. Issuance has one authority, the founder, bounded by a published
-    schedule (cap and halving) and paid only for verified work. What should
-    bind that authority to the schedule on chain, and how does a single
-    issuer square with "no chief validators" (S1)?
+18. D9. Issuance is bounded by a published schedule (cap and halving) and paid
+    only for verified work; who holds the issuing authority is not
+    established. What should bind any issuer to the schedule on chain, and how
+    does an issuer square with "no chief validators" (S1)?
 
 **Trust strand - about how the system survives without people:**
 
@@ -182,8 +183,8 @@ one or answer all; disagreement is as welcome as agreement.
 20. S2. Two-way content anchoring (hub verifies spokes, spokes verify hub)
     is tamper-evident, not tamper-proof. What external anchor - timestamping,
     mirrors, transparency logs - would you add first, and why?
-21. S3. What must be true before the project's repos survive the founder's
-    disappearance? (Keys, ownership transfer, funding of CI, documentation
+21. S3. What must be true before the project's repos survive the disappearance
+    of any single maintainer? (Keys, ownership transfer, funding of CI, documentation
     depth - be specific and unsentimental.)
 22. S4. Open source security practice says many eyes make bugs shallow;
     ternary HDL has few eyes anywhere. Until the eyes exist, what formal or
@@ -212,7 +213,7 @@ one or answer all; disagreement is as welcome as agreement.
 
 ## 6. On "compliance in all countries"
 
-The goal as originally stated by the founder was "pass compliance in all
+The goal as originally stated was "pass compliance in all
 countries". That formulation is not defensible, and this paper does not
 repeat it: several jurisdictions ban or restrict precisely the components
 this project combines (tokens, borderless networks, strong cryptography,
@@ -241,6 +242,7 @@ is:
 | 0.1 | 2026-10-10 | First consultation draft |
 | 0.1 erratum | 2026-10-11 | Sections 2 and 5: there are no investors; the founder holds 100 percent of the equity (FACTS.md section 3, founder, 2026-10-11) |
 | 0.1 erratum | 2026-10-11 | Sections 1, 2 and 3 and question D9: the TriToken contract on Base Sepolia is a retired testnet experiment, not $TRI; issuance is by the founder alone, bounded by the published schedule and paid only for verified work, on TON (FACTS.md sections 3.1 and 6, founder, 2026-10-11). D9 previously asked what happens when contracts whose ownership is renounced need fixing |
+| 0.1 erratum | 2026-10-31 | Sections 1, 2, 4 and 5 and question D9: the project launches decentralised; no person's role is recorded; who holds the issuing authority for $TRI is not established, and the two erratum rows above describe the earlier position (FACTS.md sections 1, 3.1 and 6, Owner, 2026-10-31) |
 
 Errata will be recorded in this table and never silently edited; the
 repository history is part of the record.

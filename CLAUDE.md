@@ -20,8 +20,10 @@ token policy.
   source, and only then the texts that repeat it.
 - Never put private terms in this public repository: investment amounts,
   valuation caps, tax numbers, addresses, phone numbers, citizenship.
-- Section 7 of `FACTS.md` lists statements already made in error ("co-founder",
-  "founder from Brazil", an ADGM entity, an investor). Never repeat them.
+- Section 7 of `FACTS.md` lists statements already made in error (an ADGM
+  entity, an investor). Never repeat them. `FACTS.md` records no person's role
+  in the company, so never write that anyone is the founder, a co-founder or a
+  director.
 - The plan built on those facts lives in `FINANCE_AND_COMPLIANCE.md`: how the company is
   formed, what it costs, and the token
   compliance position with its red lines. Any outward text about money, a

@@ -6,7 +6,7 @@
 
 | | |
 |---|---|
-| Founder and author | Dmitrii Vasilev, sole founder (ORCID [0009-0008-4294-6159](https://orcid.org/0009-0008-4294-6159)) |
+| Author | Dmitrii Vasilev (ORCID [0009-0008-4294-6159](https://orcid.org/0009-0008-4294-6159)) |
 | Group | Trinity S3AI / gHashTag |
 | Contact | admin@t27.ai |
 | Anchors | `phi^2 + phi^-2 = 3`, GoldenFloat family (arXiv:2606.05017), Golden Ruler numeric format catalog (arXiv:2606.09686, v3 announced 7 Sep 2026) |
@@ -20,7 +20,7 @@ other text gets corrected.
 
 | Fact | Single source |
 |---|---|
-| People, roles, ownership, investment, legal form, programme outcomes, token policy | [`FACTS.md`](FACTS.md) |
+| Ownership, investment, legal form, programme outcomes, token policy | [`FACTS.md`](FACTS.md) |
 | Formation plan, costs, investment execution, token compliance position, stakeholder agreement record | [`FINANCE_AND_COMPLIANCE.md`](FINANCE_AND_COMPLIANCE.md) |
 | Technical claims and how each one was verified | [`paper/evidence_ledger.md`](paper/evidence_ledger.md) |
 | Known weaknesses and what was done about them | [`audits/gc_intl_v2_weakness_audit_addendum.md`](audits/gc_intl_v2_weakness_audit_addendum.md) |
@@ -28,18 +28,17 @@ other text gets corrected.
 
 ## At a glance
 
-As of 2026-10-09. The details and their sources are in [`FACTS.md`](FACTS.md).
+As of 2026-10-31. The details and their sources are in [`FACTS.md`](FACTS.md).
+The project launches decentralised: no person's role in the company is recorded.
 
-- **Legal entity:** none incorporated yet. The planned vehicle is a Delaware
-  C-corporation in the founder's name. No ADGM or other UAE entity exists.
-- **Ownership:** the founder holds 100%. There are no investors (founder,
-  2026-10-11).
+- **Legal entity:** none incorporated yet. A Delaware C-corporation is the
+  vehicle under consideration; who would hold its shares is not established.
+  No ADGM or other UAE entity exists.
+- **Ownership:** there are no investors, and no equity has been issued.
 - **Hub71 Access Programme, Cohort 20:** not selected (2026-08-24).
-- **DARPA CLARA proposal FP-067:** returned as non-conforming on 2026-08-08,
-  because two administrative forms were missing.
-- **Token:** $TRI has one issuing authority, the founder, Dmitrii Vasilev,
-  and one chain of record, TON; no mainnet token exists, and no sale is
-  planned. The TriToken contract on Base Sepolia (100% of its supply locked in
+- **Token:** $TRI has one chain of record, TON; no mainnet token exists, and no
+  sale is planned. How the authority to issue $TRI is held is not established.
+  The TriToken contract on Base Sepolia (100% of its supply locked in
   MiningPool, ownership renounced; ledger rows E22, E23) is a retired testnet
   experiment and is not $TRI (`FACTS.md` section 6).
 
@@ -88,7 +87,7 @@ not a repository of its own.
 - `research/hub71_ai_competitor_matrix.md`: competitor picture. Published
   figures are kept separate from estimates.
 - `plan/submission_checklist.md`: what is ready, what is design, and what needs
-  a fact only the founder holds.
+  a fact that is held off-repo.
 - `plan/wave_intl_decomposed_plan.md`: gates, each with the check that closes it.
 
 Three files once announced as Wave-intl-1 deliverables were never written, and

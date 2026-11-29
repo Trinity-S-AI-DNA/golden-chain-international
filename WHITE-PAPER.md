@@ -56,21 +56,21 @@ record, -1 you never.
 | # | Trit | Principle |
 |---|---|---|
 | D1 | +1 | Work is the only faucet. Supply enters the system only as rewards for verified work. |
-| D2 | +1 | Issuance is by the founder alone, never discretionary in amount: every mint is bounded by the published schedule (cap and halving) and paid only for verified work (bounties and fees), on TON, the single chain of record. Validation stays with the protocol: k-of-n independent operators, one vote per operator. |
+| D2 | +1 | Issuance is never discretionary in amount (who holds the issuing authority is not established): every mint is bounded by the published schedule (cap and halving) and paid only for verified work (bounties and fees), on TON, the single chain of record. Validation stays with the protocol: k-of-n independent operators, one vote per operator. |
 | D3 | +1 | Keep the books open. Every reward, every proof, every gate state is public data by default. |
 | D4 | 0 | Code is a commons, value is a regulated river. Source obeys no one; flows obey each jurisdiction. |
 | D5 | 0 | Many stalls. No exclusive vendor, cloud, or market; concentration is measured and published. |
 | D6 | 0 | Red lines are quoted verbatim and gated on written counsel review before any act or text relies on them. |
-| D7 | -1 | No allocation. No founder pool, no investor pool, no insider reserve, no airdrop. |
+| D7 | -1 | No allocation. No investor pool, no insider reserve, no airdrop. |
 | D8 | -1 | No income promises. Hardware is never marketed with token returns. |
-| D9 | -1 | No self-initiated listing; no token sale; the project and its founder do not sell into a market they created. |
+| D9 | -1 | No self-initiated listing; no token sale; the project and the people who run it do not sell into a market they created. |
 
 ### 2.3 Trust - how the system survives people
 
 | # | Trit | Principle |
 |---|---|---|
 | S1 | +1 | No chief validators. Authority is protocol, not person; every human privilege has a published removal path. |
-| S2 | +1 | Ship the bus map. Repositories, documentation, keys, and continuous integration must be able to outlive the founder - and that claim is tested, not asserted. |
+| S2 | +1 | Ship the bus map. Repositories, documentation, keys, and continuous integration must be able to outlive any single maintainer - and that claim is tested, not asserted. |
 | S3 | +1 | Publish the transition from one maintainer to no maintainers, and rehearse it while it is still hypothetical. |
 | S4 | 0 | Verification beats trust. Two-direction anchoring, negative controls, mutation tests that must fire. |
 | S5 | 0 | Tamper-evident, never tamper-proof. Every integrity mechanism ships with its own defeat analysis. |
@@ -147,9 +147,9 @@ moves; the moment value moves, they are not (GREEN-PAPER question D2).
 
 **Reward ledger - exists as design only.** $TRI has one chain of record,
 TON (gHashTag/t27 specs/trinet/tri-bridge.t27, a design: no contract,
-vault, key or bridged token exists yet). The founder, Dmitrii Vasilev,
-alone issues $TRI, and only within the published schedule (cap and
-halving) and only as payment for verified work (D2). How the cap and the
+vault, key or bridged token exists yet). Who holds the authority to issue
+$TRI is not established; any issuance is only within the published
+schedule (cap and halving) and only as payment for verified work (D2). How the cap and the
 halving bind the mint key on chain is not established. The TriToken
 contract on Base Sepolia (100 percent of supply minted to a mining-pool
 contract, ownership renounced) is a retired testnet experiment: it is not
@@ -172,7 +172,7 @@ can be defeated; S5 forbids pretending otherwise.
 ## 5. Economics
 
 The economic constitution is four sentences: no allocation (D7); work is
-the only faucet (D1); issuance is by the founder alone, bounded by the
+the only faucet (D1); issuance is bounded by the
 published schedule of cap and halving and paid only for verified work
 (D2); the books are open (D3). Everything else -
 what work counts, how receipts price, what bootstraps supply before
@@ -181,8 +181,8 @@ rewards exist - is explicitly open (GREEN-PAPER questions D1-D9).
 The red lines of the finance plan apply verbatim and no paraphrase of them
 is authoritative: no token sale or presale; no listing the project itself
 initiates; no hardware marketed with a promise of token income; no
-marketing that points at token price; the founder and any company do not
-sell earned tokens. Each red line requires written counsel review before
+marketing that points at token price; no person who controls the project, and
+no company, sells earned tokens. Each red line requires written counsel review before
 anyone acts or writes as if it were allowed.
 
 The doctrine in one line: **code is a commons, value is a regulated
@@ -209,8 +209,8 @@ combination of:
 
 1. **Protocol rules fixed in advance** - the issuance schedule (cap and
    halving), reward gates, red lines - published before the first unit
-   moves. Issuance has one authority, the founder, and no discretion in
-   amount: every mint is bounded by the schedule and paid only for
+   moves. Who holds the issuing authority is not established, and it has no
+   discretion in amount: every mint is bounded by the schedule and paid only for
    verified work (D2), and D9 forbids the sale and listing paths.
    Validation stays with the protocol: k-of-n independent operators, one
    vote per operator.
@@ -236,9 +236,8 @@ the consultation asks which external anchor to add first.
 
 Nothing in this paper is legal advice, and no regulator has seen it.
 
-Facts: no legal entity exists; a Delaware C-corporation is planned. The
-founder is in Thailand. There are no investors; the founder holds 100
-percent. No token trades; none may be offered; nothing here is an offer. The token exists on a public testnet
+Facts: no legal entity exists; a Delaware C-corporation is under
+consideration. There are no investors, and no equity has been issued. No token trades; none may be offered; nothing here is an offer. The token exists on a public testnet
 where it can carry no value.
 
 Position: compliance by design, country by country, starting from the
@@ -293,7 +292,7 @@ shortened:
    backend, no debugger story, one chip family on the open flow; roadmap
    rows must carry their evidence level.
 8. RT-8 Single points of failure contradict the resilience narrative: one
-   account, one founder, no entity. A bus-factor disclosure table is owed.
+   account, one maintainer, no entity. A bus-factor disclosure table is owed.
 9. RT-9 Constant-heavy framing taxes the numeric work's credibility; the
    trit typing is serialization, not enforcement, and says so (section 2).
 10. RT-10 The consultation's audience and disposition log must exist, and
@@ -317,6 +316,7 @@ shortened:
 | 0.9 | 2026-10-10 | First full draft for internal review; consultation answers pending |
 | 0.9 erratum | 2026-10-11 | Section 7: there are no investors; the founder holds 100 percent (FACTS.md section 3, founder, 2026-10-11) |
 | 0.9 erratum | 2026-10-11 | Principle D2 rewritten, sections 4, 5 and 6 to match: issuance is by the founder alone, bounded by the published schedule and paid only for verified work, on TON; the TriToken contract on Base Sepolia is a retired testnet experiment, not $TRI (FACTS.md sections 3.1 and 6, founder, 2026-10-11). D2 previously read "Publish the rules of emission before the first unit moves. Halving, not discretion; a schedule, not a decision." |
+| 0.9 erratum | 2026-10-31 | Principles D2, D7, D9 and S2 and sections 4, 5, 7 and the red-team list: the project launches decentralised; no person's role is recorded; who holds the issuing authority for $TRI is not established, and the two erratum rows above describe the earlier position (FACTS.md sections 1, 3.1 and 6, Owner, 2026-10-31) |
 | 1.0 | planned 2027-01-01 | Incorporates GREEN-PAPER consultation; anchor coverage extended |
 
 ---
